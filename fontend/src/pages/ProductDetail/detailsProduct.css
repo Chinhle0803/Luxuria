@@ -1,0 +1,556 @@
+.no-margin-bottom {
+  margin-bottom: 0;
+}
+
+.mauXanh{
+  color: #3674B5;
+}
+.size-box {
+width: 35px;
+height: 35px;
+display: flex;
+align-items: center;
+justify-content: center;
+border: 1px solid #555050;
+border-radius: 8px;
+cursor: pointer;
+transition: all 0.3s;
+font-weight: bold;
+background-color: white;
+}
+
+.size-box:hover {
+background-color: #f0f0f0;
+}
+
+.size-box.selected {
+background-color: #0279f9;
+color: white;
+}
+.backGround{
+background-color:  rgba(242, 242, 242, 1);
+padding: 5px 5px;
+border-radius: 7px;
+}
+.img-sevies{
+width: 25px;
+height: 20px;
+}
+.backGround-sevies{
+background-color:  rgba(242, 242, 242, 1);
+padding: 8px 10px;
+border-radius: 7px;
+}
+.btn-add{
+margin-top: 10px;
+height: 50px;
+width: 49%;
+background-color: #0279f9;
+background-color: #07498f;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 7px;
+cursor: pointer;
+transition: all 0.3s;
+}
+.nav-pills .nav-link.custom-tab {
+color: black;
+border-bottom: 2px solid transparent;
+border-radius: 0;
+}
+
+
+.nav-pills .nav-link.custom-tab.active {
+background-color: rgb(242, 242, 242);
+color: black;
+border-bottom: 2px solid #3674B5;
+border-radius: 0;
+}
+.mo_Ta>p{
+line-height: 1.2;
+margin-bottom: 0;
+padding: 7px 10px;
+}
+.backGround_MoTa{
+background-color:  rgba(242, 242, 242, 1);
+padding: 5px 10px;
+border-radius: 7px;
+}
+.custom-paragraph{
+line-height: 1.2;
+margin-bottom: 0;
+padding: 5px 10px;
+margin-bottom: 0;
+}
+
+.accordion-button {
+padding: 6px 5px;
+color: #07498f;
+}
+.custom-accordion {
+margin-bottom: 10px; 
+box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); 
+color: #0279f9 !important;
+background-color: transparent !important;
+}
+.img-thumbnail {
+background-color: rgba(0, 0, 0, 0);
+}
+
+/* Review Section Styles */
+.review-card {
+  transition: all 0.3s ease;
+  border-radius: 12px !important;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1) !important;
+}
+
+.rating-stars {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.rating-star-container {
+  display: inline-block;
+  position: relative;
+}
+
+.rating-star-container:hover ~ .rating-star-container svg {
+  color: #e0e0e0;
+}
+
+.review-textarea {
+  border-radius: 8px;
+  resize: none;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+.review-textarea:focus {
+  box-shadow: 0 0 0 3px rgba(54, 116, 181, 0.1);
+  border-color: #3674B5;
+}
+
+.review-button {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.review-section-title {
+  font-weight: 600;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.review-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #3674B5;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.review-content {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f5f5f5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.empty-reviews {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+}
+
+.rating-display {
+  display: flex;
+  align-items: center;
+}
+
+/* Animation for new reviews */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.review-card {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+/* Review Tab Styles */
+.nav-pills .nav-link[data-rr-ui-event-key="reviews"] {
+  position: relative;
+}
+
+.nav-pills .nav-link[data-rr-ui-event-key="reviews"]::after {
+  content: 'Mới';
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ff4081;
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* Review Counter Button */
+.review-counter-btn {
+  color: #3674B5;
+  transition: all 0.2s ease;
+}
+
+.review-counter-btn:hover {
+  color: #ff4081;
+  text-decoration: underline !important;
+}
+
+/* Hover effects for rating stars */
+.rating-star-container svg:hover {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Focus styles for review form */
+.review-form-card .form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(54, 116, 181, 0.25);
+  border-color: #3674B5;
+}
+
+.review-form-card {
+  border-radius: 12px !important;
+  transition: all 0.3s ease;
+  background-color: #f9f9f9;
+}
+
+.review-form-card:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08) !important;
+}
+
+/* Custom animation for review submit button */
+.review-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.review-button::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  opacity: 0;
+  border-radius: 100%;
+  transform: scale(1, 1) translate(-50%);
+  transform-origin: 50% 50%;
+}
+
+.review-button:focus:not(:active)::after {
+  animation: ripple 1s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0, 0);
+    opacity: 0.5;
+  }
+  20% {
+    transform: scale(25, 25);
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(40, 40);
+  }
+}
+
+/* Rating statistics styles */
+.rating-stats {
+  border-radius: 12px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  background-color: #f8f9fa !important;
+}
+
+.rating-label {
+  width: 50px;
+  font-size: 0.875rem;
+  text-align: right;
+  font-weight: 500;
+}
+
+.rating-count {
+  width: 30px;
+  font-size: 0.875rem;
+  text-align: right;
+  font-weight: 500;
+}
+
+.progress {
+  background-color: #e9ecef;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  transition: width 1s ease;
+}
+
+/* Enhanced Product Detail Page Styles */
+.product-main-image {
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.product-main-image:hover {
+  transform: scale(1.02);
+}
+
+.product-thumbnail {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  opacity: 0.7;
+}
+
+.product-thumbnail.active {
+  border-color: #3674B5;
+  opacity: 1;
+}
+
+.product-thumbnail:hover {
+  opacity: 1;
+}
+
+.product-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.product-code {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.product-price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #3674B5;
+  margin-bottom: 0.5rem;
+}
+
+.product-installment {
+  font-size: 0.9rem;
+  color: #212529;
+  background-color: #f8f9fa;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.size-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.size-guide-link {
+  color: #3674B5;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.promo-box {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.promo-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #212529;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 10px;
+}
+
+.promo-item {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.promo-icon {
+  color: #3674B5;
+  margin-right: 10px;
+  font-size: 1.1rem;
+}
+
+.service-box {
+  display: flex;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px 0;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding: 0 10px;
+}
+
+.service-item:not(:last-child) {
+  border-right: 1px solid #e9ecef;
+}
+
+.service-icon {
+  margin-right: 10px;
+}
+
+.service-text {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #3674B5;
+}
+
+.action-button {
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.buy-now-btn {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+  height: 60px;
+  font-size: 1.1rem;
+}
+
+.buy-now-btn:hover {
+  background-color: #c0392b;
+  border-color: #c0392b;
+}
+
+.secondary-button {
+  height: 50px;
+  width: 49%;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.cart-btn {
+  background-color: #3674B5;
+  border-color: #3674B5;
+}
+
+.cart-btn:hover {
+  background-color: #2c5c92;
+  border-color: #2c5c92;
+}
+
+.call-btn {
+  background-color: #07498f;
+  border-color: #07498f;
+  color: white;
+}
+
+.call-btn:hover {
+  background-color: #053567;
+  border-color: #053567;
+}
+
+/* Enhanced Tab Styles */
+.custom-tabs {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.custom-tab {
+  font-weight: 600;
+  padding: 15px !important;
+  transition: all 0.3s ease;
+}
+
+.tab-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Store Map Styles */
+.store-map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  margin: 30px 0;
+}
+
+.store-map-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #212529;
+}
+
+/* Similar Products Section */
+.similar-products-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 40px 0 20px;
+  color: #212529;
+  text-align: center;
+  position: relative;
+}
+
+.similar-products-title:after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: #3674B5;
+}

@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+}
+
+:root {
+  /* Tăng cỡ chữ toàn bộ website lớn hơn nữa */
+  --font-size-xs: 1.25rem;     /* 20px - tăng từ 18px */
+  --font-size-sm: 1.375rem;    /* 22px - tăng từ 20px */
+  --font-size-base: 1.5rem;    /* 24px - tăng từ 22px */
+  --font-size-md: 1.75rem;     /* 28px - tăng từ 24px */
+  --font-size-lg: 2rem;        /* 32px - tăng từ 28px */
+  --font-size-xl: 2.5rem;      /* 40px - tăng từ 36px */
+  --font-size-2xl: 3rem;       /* 48px - tăng từ 44px */
+  --font-size-3xl: 3.75rem;    /* 60px - tăng từ 56px */
+  --font-size-4xl: 4.5rem;     /* 72px - tăng từ 68px */
+  
+  /* Điều chỉnh line-height cho phù hợp */
+  --line-height-tight: 1.3;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.85;
+}

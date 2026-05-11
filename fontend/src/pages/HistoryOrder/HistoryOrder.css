@@ -1,0 +1,258 @@
+.history-order-title {
+  color: #333;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.history-order-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 3px;
+  background-color: #d4af37;
+}
+
+.order-history-table thead th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  color: #495057;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.order-history-table tbody tr:hover {
+  background-color: #f8f9fa;
+  transition: background-color 0.2s ease;
+}
+
+.order-history-table tbody tr td {
+  vertical-align: middle;
+  padding: 12px 8px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #333;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background-color: #d4af37;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.info-row {
+  display: flex;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #555;
+  flex-basis: 30%;
+}
+
+.info-value {
+  flex-basis: 70%;
+}
+
+.product-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.product-table th {
+  background-color: #f8f9fa;
+  color: #495057;
+  padding: 10px;
+}
+
+.product-table td {
+  padding: 12px 10px;
+  vertical-align: middle;
+}
+
+.product-table tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+.product-table tbody tr:hover {
+  background-color: rgba(212, 175, 55, 0.05);
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-top: 2px solid #dee2e6;
+  margin-top: 10px;
+}
+
+.total-label {
+  font-weight: 600;
+  font-size: 18px;
+  color: #333;
+}
+
+.total-value {
+  font-weight: 700;
+  font-size: 18px;
+  color: #d4af37;
+}
+
+/* Badge custom styles */
+.badge.bg-warning {
+  background-color: #fff3cd !important;
+  color: #856404 !important;
+  border: 1px solid #ffeeba;
+}
+
+.badge.bg-success {
+  background-color: #d4edda !important;
+  color: #155724 !important;
+  border: 1px solid #c3e6cb;
+}
+
+.badge.bg-danger {
+  background-color: #f8d7da !important;
+  color: #721c24 !important;
+  border: 1px solid #f5c6cb;
+}
+
+.badge.bg-info {
+  background-color: #d1ecf1 !important;
+  color: #0c5460 !important;
+  border: 1px solid #bee5eb;
+}
+
+.badge.bg-primary {
+  background-color: #cce5ff !important;
+  color: #004085 !important;
+  border: 1px solid #b8daff;
+}
+
+/* Button hover effects */
+.btn-outline-primary:hover {
+  box-shadow: 0 2px 5px rgba(0, 123, 255, 0.3);
+}
+
+.btn-outline-danger:hover {
+  box-shadow: 0 2px 5px rgba(220, 53, 69, 0.3);
+}
+
+/* Modal animations */
+.modal-content {
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .info-row {
+    flex-direction: column;
+  }
+  
+  .info-label, .info-value {
+    flex-basis: 100%;
+  }
+  
+  .info-value {
+    margin-top: 5px;
+  }
+
+  .order-history-table {
+    font-size: 0.9rem;
+  }
+}
+
+/* Order Detail Modal Styles */
+.order-detail-modal .modal-content {
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  color: #333;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.info-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 35% 65%;
+  margin-bottom: 10px;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #555;
+}
+
+.info-value {
+  color: #333;
+}
+
+.product-table {
+  margin-top: 15px;
+}
+
+.product-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.product-img {
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.total-label {
+  color: #333;
+}
+
+.total-value {
+  color: #d9534f;
+} 

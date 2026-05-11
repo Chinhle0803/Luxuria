@@ -42,7 +42,7 @@ npm run dev
 ## 📂 Kiến Trúc Thư Mục
 
 - `/backend`: Chứa mã nguồn server API (Controllers, Models, Routers, ...).
-- `/fontend`: Chứa mã nguồn giao diện build bằng Vite, React components, pages, contexts.
+- `/frontend`: Chứa mã nguồn giao diện build bằng Vite, React components, pages, contexts.
 
 ## 👥 Nhóm Thực Hiện
 - **Nhóm 09** - Môn học Phát Triển Giao Diện Người Dùng (PTGDUD)

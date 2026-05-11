@@ -45,4 +45,4 @@ npm run dev
 - `/frontend`: Chứa mã nguồn giao diện build bằng Vite, React components, pages, contexts.
 
 ## 👥 Nhóm Thực Hiện
-- **Nhóm 09** - Môn học Phát Triển Giao Diện Người Dùng (PTGDUD)
+- **Nhóm 09** - Team Project
